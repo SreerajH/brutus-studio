@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --no-src-dir --import-alias=\"@/*\" --use-npm --yes)",
+      "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --no-src-dir --import-alias=\"@/*\" --use-npm --yes --no-git)",
+      "Bash(npm install *)",
+      "Bash(npx tsc *)",
+      "Bash(npm run *)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3000)",
+      "Bash(mv \"house in the cliff.jpg\" house_in_the_cliff.jpg)",
+      "Bash(mv \"library of silences.png\" library_of_silences.png)",
+      "Bash(mv \"Mill Conversion.jpg\" Mill_Conversion.jpg)",
+      "Bash(mv \"Maren Voss.jpg\" Maren_Voss.jpg)",
+      "Bash(mv \"Kenji Nakamura.jpg\" Kenji_Nakamura.jpg)",
+      "Bash(mv \"Amara Osei.jpg\" Amara_Osei.jpg)",
+      "Bash(mv \"Lars Bergström.jpg\" Lars_Bergstrom.jpg)",
+      "Bash(mv -f \"house_in_the_cliff new HQ version.jpg\" house_in_the_cliff.jpg)",
+      "Bash(mv -f \"pavilion new HQ version.jpg\" pavilion.jpg)",
+      "Read(//c/c/Users/Sreeraj H/projects/BRUTUS STUDIO/public/images/**)"
+    ]
+  }
+}

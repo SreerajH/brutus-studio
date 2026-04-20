@@ -1,0 +1,93 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-void:    #0D0D0B;
+  --color-smoke:   #1A1A17;
+  --color-ash:     #2E2E2A;
+  --color-dust:    #4A4A44;
+  --color-bone:    #8A8A80;
+  --color-paper:   #F5F0E8;
+  --color-ivory:   #EDE8DC;
+  --color-sand:    #C8B89A;
+  --color-white:   #FAFAF8;
+}
+
+@layer base {
+  * {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--color-void);
+    color: var(--color-paper);
+    font-family: var(--font-cormorant), serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::selection {
+    background-color: var(--color-sand);
+    color: var(--color-void);
+  }
+
+  :focus-visible {
+    outline: 1px solid var(--color-sand);
+    outline-offset: 2px;
+  }
+}
+
+@layer utilities {
+  .text-caption {
+    font-family: var(--font-space-mono), monospace;
+    font-size: 11px;
+    line-height: 1.4;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+
+  .text-body-serif {
+    font-family: var(--font-cormorant), serif;
+    font-size: 17px;
+    line-height: 1.7;
+  }
+
+  .text-subhead {
+    font-family: var(--font-cormorant), serif;
+    font-size: 22px;
+    line-height: 1.4;
+    font-style: italic;
+  }
+
+  .text-heading {
+    font-family: var(--font-cormorant), serif;
+    font-size: 40px;
+    line-height: 1.1;
+    font-weight: 300;
+  }
+
+  .mix-blend-diff {
+    mix-blend-mode: difference;
+  }
+
+  .cursor-view {
+    cursor: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
